@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Untuk Umi dari Alfian 💘</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#fff1f7; --bg2:#e8f3ff; --accent:#ff7fbf; --accent2:#6aa9ff; --ink:#2b1b2b;
+      --card:#ffffff; --shadow:0 10px 30px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: 'Quicksand', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color:var(--ink);
+      background: radial-gradient(1200px 800px at 10% 10%, var(--bg1), transparent),
+                  radial-gradient(1200px 800px at 90% 90%, var(--bg2), transparent),
+                  linear-gradient(180deg,#fff,#fff);
+      overflow-x:hidden;
+    }
+    .wrap{min-height:100dvh; display:grid; place-items:center; padding:24px}
+
+    .card{
+      position:relative; width:100%; max-width:860px; background:var(--card); border-radius:28px; box-shadow:var(--shadow);
+      padding:28px; overflow:hidden; isolation:isolate;
+    }
+    .halo{
+      position:absolute; inset:-30%; background: radial-gradient(600px 300px at 20% 10%, rgba(255,127,191,.18), transparent),
+                                 radial-gradient(500px 400px at 80% 80%, rgba(106,169,255,.18), transparent);
+      filter: blur(20px); z-index:-1; pointer-events:none;
+    }
+
+    h1{
+      font-family:'Pacifico', cursive; font-size:clamp(28px, 5vw, 46px); margin:0 0 6px; line-height:1.1;
+      background:linear-gradient(45deg, var(--accent), var(--accent2));
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+      text-shadow:0 2px 0 rgba(255,255,255,.9);
+    }
+    .subtitle{opacity:.8; margin-bottom:18px}
+
+    .pill{
+      display:inline-flex; align-items:center; gap:8px; border-radius:999px; padding:10px 14px; background:#fff6fb; color:#a01864; font-weight:700; font-size:14px; box-shadow: 0 6px 16px rgba(255,127,191,.22);
+    }
+
+    .grid{display:grid; grid-template-columns:1.1fr .9fr; gap:18px}
+    @media (max-width:840px){.grid{grid-template-columns:1fr}}
+
+    .panel{background:#ffffffcc; border:1px solid #f3e7ef; border-radius:22px; padding:18px; box-shadow:0 6px 18px rgba(0,0,0,.04)}
+
+    .type{min-height:64px; font-size:18px; line-height:1.55}
+    .type .cursor{display:inline-block; width:10px; height:1.2em; background: currentColor; opacity:.6; animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+
+    .btns{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+    button{
+      appearance:none; border:none; cursor:pointer; padding:12px 16px; border-radius:16px; font-weight:800; letter-spacing:.3px;
+      background:linear-gradient(180deg,#fff,#ffe9f5); color:#a01864; box-shadow:0 8px 16px rgba(255,127,191,.25);
+      transition: transform .14s ease, box-shadow .14s ease; will-change:transform;
+    }
+    button:hover{transform: translateY(-2px)}
+    button:active{transform: translateY(0)}
+
+    .toast{position:fixed; left:50%; transform:translateX(-50%); bottom:20px; background:#221525; color:white; padding:10px 14px; border-radius:12px; box-shadow:var(--shadow); opacity:0; pointer-events:none}
+
+    .notes{display:grid; gap:10px; margin-top:10px}
+    .note{background:#fff; border:1px dashed #ffd3ea; border-radius:16px; padding:12px 14px; font-size:15px; position:relative}
+    .note::after{content:'❤'; position:absolute; right:10px; top:-12px; transform:rotate(-12deg)}
+
+    .flower-bed{position:relative; height:180px; overflow:visible; display:grid; place-items:center}
+    .flower{position:absolute; transform:translate(-50%,-50%) scale(0); animation: bloom .9s forwards ease-out; filter: drop-shadow(0 6px 10px rgba(0,0,0,.18))}
+    @keyframes bloom{to{transform:translate(-50%,-50%) scale(1)}}
+
+    /* Floating hearts background */
+    .float-layer{position:absolute; inset:0; overflow:hidden; pointer-events:none}
+    .heart{position:absolute; font-size:18px; opacity:0; animation: rise var(--dur) linear forwards; filter: drop-shadow(0 4px 6px rgba(0,0,0,.15))}
+    @keyframes rise{0%{transform:translateY(10px) scale(.8); opacity:0} 10%{opacity:.85} 90%{opacity:.85} 100%{transform:translateY(-110%) scale(1.1); opacity:0}}
+
+    /* Cute cloud game */
+    .sky{position:relative; height:160px; background:linear-gradient(180deg,#f8fbff,#ffffff); border:1px solid #e8f0ff; border-radius:18px; overflow:hidden}
+    .cloud{position:absolute; padding:12px 18px; background:#eef6ff; border-radius:999px; box-shadow:0 8px 14px rgba(0,0,0,.05); cursor:pointer; user-select:none; transition: transform .15s}
+    .cloud:active{transform:scale(.97)}
+
+    /* Confetti */
+    .confetti{position:fixed; inset:0; pointer-events:none}
+    .confetti span{position:absolute; font-size:20px; animation:drop 900ms ease-out forwards}
+    @keyframes drop{to{transform: translate(var(--x), var(--y)) rotate(720deg); opacity:0}}
+
+    .footer{margin-top:14px; font-size:13px; opacity:.65; text-align:center}
+
+    /* Respect reduced motion */
+    @media (prefers-reduced-motion: reduce){
+      *{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="region" aria-label="Surat semangat untuk Umi">
+      <div class="halo" aria-hidden="true"></div>
+      <div class="float-layer" id="floatLayer" aria-hidden="true"></div>
+
+      <div class="pill" aria-live="polite">💌 Dari Alfian untuk Umi</div>
+      <h1>Umi, jangan sedih ya ✨</h1>
+      <p class="subtitle">Kalau hari ini berat, pegang tangan Alfian di sini dulu. Kita pelan-pelan bareng. 🤍</p>
+
+      <div class="grid">
+        <!-- Left: Messages & Buttons -->
+        <section class="panel" aria-label="Kata semangat">
+          <div id="type" class="type" aria-live="polite"><span class="cursor" aria-hidden="true"></span></div>
+
+          <div class="btns">
+            <button id="btnSemangat">Mulai Kata Semangat 💖</button>
+            <button id="btnPeluk">Peluk Virtual 🤗</button>
+            <button id="btnBunga">Bunga untuk Umi 🌸</button>
+          </div>
+
+          <div class="notes" id="notes"></div>
+        </section>
+
+        <!-- Right: Mini game & Flowers -->
+        <section class="panel" aria-label="Langit ceria">
+          <div class="sky" id="sky" aria-label="Pecahkan awan sedih">
+            <!-- clouds injected by JS -->
+          </div>
+          <div class="flower-bed" id="garden" aria-label="Kebun bunga untuk Umi"></div>
+        </section>
+      </div>
+
+      <section class="panel" style="margin-top:16px" aria-label="Surat kecil">
+        <details>
+          <summary style="cursor:pointer; font-weight:800">📜 Surat kecil dari Alfian</summary>
+          <p style="margin-top:10px">Hai Umi, terima kasih sudah hebat sampai hari ini. Menangis itu nggak apa-apa—itu tanda kamu berani merasakan. 
+            Alfian selalu ada di samping Umi. Kalau dunia terasa ramai, kita cari sudut tenang berdua. 
+            Satu janji ya: kita tumbuh bareng, pelan tapi pasti. 🫶</p>
+        </details>
+      </section>
+
+      <p class="footer">Tekan awan sedihnya, lihat ia berubah jadi ceria ☁️→😊 | Buat dengan sayang oleh Alfian</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Peluk terkirim! 🤍</div>
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+  <script>
+    // --- Typing messages ---
+    const messages = [
+      'Umi, kamu berharga. Tangismu bukan lemah, itu bukti hati yang tulus. 💗',
+      'Istirahat sebentar ya. Tarik napas… hembuskan… kamu aman di sini. 🌿',
+      'Satu langkah kecil hari ini sudah cukup. Alfian bangga sama Umi. ✨',
+      'Kalau gelap, ingat: bintang nggak kelihatan kalau siang. Sabarmu itu cahaya. 🌟',
+      'Umi nggak sendirian. Pegang tangan Alfian ya? 🤝'
+    ];
+
+    const typeBox = document.getElementById('type');
+    let idx = 0;
+
+    function typeMessage(text){
+      return new Promise(resolve=>{
+        typeBox.innerHTML = '';
+        const cursor = document.createElement('span');
+        cursor.className = 'cursor';
+        typeBox.appendChild(document.createTextNode(''));
+        typeBox.appendChild(cursor);
+
+        let i=0;
+        const tick = () => {
+          typeBox.firstChild.textContent = text.slice(0,i);
+          i++;
+          if(i <= text.length){
+            requestAnimationFrame(()=>setTimeout(tick, 18));
+          } else {
+            resolve();
+          }
+        };
+        tick();
+      })
+    }
+
+    async function playMessages(){
+      const m = messages[idx % messages.length];
+      await typeMessage(m);
+      addNote(m);
+      heartBurst();
+      confettiBurst(['💖','✨','🌸','🤍']);
+      idx++;
+    }
+
+    // --- Notes ---
+    const notes = document.getElementById('notes');
+    function addNote(text){
+      const n = document.createElement('div');
+      n.className='note';
+      n.textContent = text;
+      notes.prepend(n);
+      while(notes.children.length>4){notes.lastChild.remove()}
+    }
+
+    // --- Toast ---
+    const toast = document.getElementById('toast');
+    function showToast(msg){
+      toast.textContent = msg;
+      toast.style.opacity = '1';
+      toast.style.transform = 'translate(-50%, -6px)';
+      setTimeout(()=>{
+        toast.style.opacity='0';
+        toast.style.transform = 'translate(-50%, 0)';
+      }, 1600);
+    }
+
+    // --- Floating hearts layer ---
+    const floatLayer = document.getElementById('floatLayer');
+    function spawnHeart(){
+      const h = document.createElement('div');
+      h.className = 'heart';
+      h.textContent = Math.random() < .6 ? '❤' : '💗';
+      h.style.left = Math.random()*100 + '%';
+      h.style.bottom = '-10px';
+      h.style.setProperty('--dur', (6 + Math.random()*4)+'s');
+      floatLayer.appendChild(h);
+      setTimeout(()=>h.remove(), 11000);
+    }
+    setInterval(spawnHeart, 1000);
+
+    // --- Burst hearts ---
+    function heartBurst(x,y){
+      for(let i=0;i<12;i++){
+        const h = document.createElement('div');
+        h.className='heart';
+        h.textContent = ['❤','💗','💖','💕'][i%4];
+        h.style.left = (x?x:50) + '%';
+        h.style.bottom = (y?y:10) + '%';
+        h.style.setProperty('--dur','2.6s');
+        floatLayer.appendChild(h);
+        setTimeout(()=>h.remove(), 3000);
+      }
+    }
+
+    // --- Flowers ---
+    const garden = document.getElementById('garden');
+    function addFlower(){
+      const f = document.createElementNS('http://www.w3.org/2000/svg','svg');
+      f.setAttribute('viewBox','0 0 100 120');
+      f.setAttribute('width','90');
+      f.setAttribute('height','108');
+      f.classList.add('flower');
+      f.style.left = (20 + Math.random()*60) + '%';
+      f.style.top = (30 + Math.random()*60) + '%';
+      f.innerHTML = `
+        <defs>
+          <radialGradient id="g1" cx="50%" cy="50%">
+            <stop offset="0%" stop-color="#fff0f7"/>
+            <stop offset="100%" stop-color="#ff7fbf"/>
+          </radialGradient>
+        </defs>
+        <g transform="translate(50,70)">
+          <rect x="-2" y="0" width="4" height="40" rx="2" fill="#6aa9ff"/>
+          <circle r="16" fill="url(#g1)"/>
+          <circle r="10" fill="#ffd3ea" transform="translate(0,-20)"/>
+          <circle r="10" fill="#ffd3ea" transform="translate(0,20)"/>
+          <circle r="10" fill="#ffd3ea" transform="translate(-20,0)"/>
+          <circle r="10" fill="#ffd3ea" transform="translate(20,0)"/>
+          <circle r="7" fill="#ff7fbf"/>
+        </g>`;
+      garden.appendChild(f);
+      setTimeout(()=>f.remove(), 12000);
+    }
+
+    // --- Cloud mini-game ---
+    const sky = document.getElementById('sky');
+    const cloudTexts = ['hiks','duh','sedih','capek','khawatir'];
+    function spawnCloud(){
+      const c = document.createElement('div');
+      c.className='cloud';
+      c.textContent = cloudTexts[Math.floor(Math.random()*cloudTexts.length)] + '…';
+      c.style.left = Math.random()*75 + '%';
+      c.style.top = Math.random()*60 + 10 + 'px';
+      sky.appendChild(c);
+      const timer = setTimeout(()=>{ c.remove(); }, 6000);
+      c.addEventListener('click', ()=>{
+        clearTimeout(timer);
+        c.textContent='😊';
+        c.style.background='#eafff1';
+        c.style.border='1px solid #d1ffe2';
+        setTimeout(()=>c.remove(), 700);
+        confettiBurst(['✨','💖','🌸','🤍']);
+      });
+    }
+    setInterval(spawnCloud, 1400);
+
+    // --- Confetti ---
+    const conf = document.getElementById('confetti');
+    function confettiBurst(chars){
+      for(let i=0;i<24;i++){
+        const s=document.createElement('span');
+        s.textContent = chars[i%chars.length];
+        const cx = innerWidth/2 + (Math.random()*140-70);
+        const cy = innerHeight/2 + (Math.random()*40-20);
+        s.style.left = cx + 'px';
+        s.style.top = cy + 'px';
+        const dx = (Math.random()*2-1)*220 + 'px';
+        const dy = (300 + Math.random()*180) + 'px';
+        s.style.setProperty('--x', dx);
+        s.style.setProperty('--y', dy);
+        conf.appendChild(s);
+        setTimeout(()=>s.remove(), 1000);
+      }
+    }
+
+    // --- Buttons ---
+    document.getElementById('btnSemangat').addEventListener('click', playMessages);
+    document.getElementById('btnPeluk').addEventListener('click', ()=>{
+      showToast('Peluk dari Alfian untuk Umi 🤍');
+      heartBurst(50, 10);
+    });
+    document.getElementById('btnBunga').addEventListener('click', ()=>{
+      for(let i=0;i<3;i++) setTimeout(addFlower, i*160);
+    });
+
+    // Initialize first line
+    typeMessage('Hai Umi, boleh senyum dikit? Semesta jadi lebih cantik kalau kamu tersenyum. 🌸');
+  </script>
+</body>
+</html>
